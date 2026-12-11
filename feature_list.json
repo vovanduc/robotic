@@ -1,0 +1,31 @@
+{
+  "features": [
+    {
+      "id": "feat-001",
+      "name": "Dựng harness dcnet-workflow cho repo",
+      "description": "Nhánh mặc định main, state files, AGENTS.md, bundle tri thức knowledge/, init.sh kiểm tri thức.",
+      "dependencies": [],
+      "status": "done",
+      "done_when": "./init.sh xanh (gồm kb.py validate --links), GitHub vovanduc/robotic chỉ có nhánh main và main là nhánh mặc định.",
+      "evidence": "Xem progress.md, phiên 2026-12-11."
+    },
+    {
+      "id": "feat-002",
+      "name": "Tìm hiểu Microduck và nạp tri thức nền robotics",
+      "description": "Đọc Microduck (Pollen Robotics, bản dựng lại HeyPCB) và lộ trình học robotics từ hai bài X, chưng cất vào knowledge/ có nguồn.",
+      "dependencies": ["feat-001"],
+      "status": "done",
+      "done_when": "knowledge/ có concept Microduck (phần mềm, huấn luyện, phần cứng, mỗi ý có nguồn), gotcha liên quan, bài tham chiếu lộ trình học; kb.py validate --links xanh.",
+      "evidence": "knowledge/systems/microduck.md, knowledge/gotchas/microduck-*.md, knowledge/reference/robotics-learning-map.md; ./init.sh xanh ngày 2026-12-11."
+    },
+    {
+      "id": "feat-003",
+      "name": "Chạy policy Microduck trong MuJoCo trên Mac",
+      "description": "Clone microduck_rl, tải một policy ONNX đã huấn luyện từ Hugging Face, lái con vịt mô phỏng bằng bàn phím. Bước học đầu tiên không cần phần cứng.",
+      "dependencies": ["feat-002"],
+      "status": "not-started",
+      "done_when": "Lệnh uv run mjpython scripts/infer_policy.py --walking <policy.onnx> mở viewer MuJoCo trên Mac và con vịt đi theo phím; lệnh và commit SHA ghi vào knowledge/runbooks/.",
+      "evidence": ""
+    }
+  ]
+}

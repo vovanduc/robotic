@@ -62,22 +62,9 @@ Link đầy đủ nằm trong bài gốc [S1].
 
 # Repo GitHub
 
-Bài gốc xếp repo theo tháng [S1]. Cột sao và lần push cuối là số tôi đọc bằng `gh api` ngày 11/12/2026 [S2].
+Bài gốc xếp repo theo tháng [S1]: tháng 2–3 có SO-ARM100, Arduino-FOC, linorobot2, Berkeley Humanoid Lite; tháng 4 có navigation2, ros2_control, slam_toolbox; tháng 5 có PythonRobotics, robotics-toolbox-python, opencv, moveit2, drake; tháng 6 có lerobot, act, diffusion_policy, openpi, mujoco, IsaacLab, legged_gym.
 
-| Tháng | Repo | Sao | Push cuối | Dùng để |
-|---|---|---|---|---|
-| 2–3 | `TheRobotStudio/SO-ARM100` | 8.456 | 2026-11-20 | Cánh tay SO-100/SO-101 |
-| 2–3 | `simplefoc/Arduino-FOC` | 3.211 | 2026-10-07 | Điều khiển motor BLDC bằng FOC |
-| 2–3 | `HybridRobotics/berkeley-humanoid-lite` | 2.368 | 2026-03-10 | Humanoid mở |
-| 4 | `ros2/ros2` | 6.471 | 2026-12-03 | ROS 2 |
-| 4 | `ros-navigation/navigation2` | 5.191 | 2026-12-10 | Nav2: lập đường và tránh vật cản |
-| 5 | `AtsushiSakai/PythonRobotics` | 31.088 | 2026-12-07 | Code mẫu và hoạt hình cho định vị, SLAM, lập đường, cánh tay |
-| 5 | `opencv/opencv` | 91.979 | 2026-12-11 | Thị giác máy tính |
-| 6 | `huggingface/lerobot` | 29.390 | 2026-12-11 | Học từ demo, dataset, policy |
-| 6 | `google-deepmind/mujoco` | 18.908 | 2026-12-11 | Mô phỏng vật lý |
-| — | `google-deepmind/gemini-robotics-sdk` | 636 | 2026-12-02 | SDK Gemini Robotics |
-
-Bài gốc liệt kê thêm, chưa kiểm số: awesome-robotics, awesome-robotics-libraries, linorobot2, ros2_control, slam_toolbox, robotics-toolbox-python, moveit2, drake, act, diffusion_policy, openpi, IsaacLab, legged_gym [S1].
+Giấy phép, số sao, lần cập nhật cuối và lưu ý Mac hay NVIDIA của từng repo nằm ở [danh mục tool mã nguồn mở](robotics-open-source-tools.md). Mẫu prompt và lệnh cài đặt trong bài nằm ở [mẫu prompt và lệnh](robotics-ai-prompts.md).
 
 # Liên hệ với dự án này
 

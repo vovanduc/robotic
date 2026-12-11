@@ -10,7 +10,7 @@ Repo vừa dựng xong. Mục tiêu dự án: học và phát triển robotics, 
 ### Đã xong
 
 - feat-001 (dựng harness): nhánh mặc định `main`, đã xóa `master`; state files; `AGENTS.md`; bundle `knowledge/`; `init.sh` chạy `kb.py validate --links`.
-- feat-002 (tìm hiểu Microduck và tri thức nền): concept [Microduck](knowledge/systems/microduck.md), hai gotcha, bài tham chiếu [lộ trình học 6 tháng](knowledge/reference/robotics-learning-map.md). Nguồn: bài HeyPCB trên X, README hai repo Pollen, trang Pollen, X Article của @0xMovez.
+- feat-002 (tìm hiểu Microduck và tri thức nền): concept [Microduck](knowledge/systems/microduck.md), hai gotcha, [lộ trình học 6 tháng](knowledge/reference/robotics-learning-map.md), [danh mục 41 tool mã nguồn mở](knowledge/reference/robotics-open-source-tools.md), [mẫu prompt và lệnh cài đặt](knowledge/reference/robotics-ai-prompts.md). Nguồn: bài HeyPCB, README repo Pollen, trang Pollen, ba bài X (@noisyb0y1, hai bài @0xMovez), `gh api` cho từng repo.
 - Cài global skill `twitter-reader` (daymade/claude-code-skills): đọc post và X Article qua api.fxtwitter.com, không cần đăng nhập.
 
 ### Next Session (việc kế)

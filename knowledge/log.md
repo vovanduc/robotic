@@ -14,3 +14,4 @@ title: Knowledge change log
 - 2026-12-11 — reference/robotics-open-source-tools — thêm: danh mục 41 repo mã nguồn mở (kiểm bằng gh api), gộp từ post @0xMovez 2130802864549187874, @noisyb0y1 và bài 6 tháng; bỏ câu «kỹ sư DeepMind chia sẻ» vì không có nguồn.
 - 2026-12-11 — reference/robotics-ai-prompts — thêm: 8 mẫu prompt và lệnh LeRobot SO-101, ROS 2 Lyrical, lấy từ khối code của bài 6 tháng (lần đọc trước bỏ sót).
 - 2026-12-11 — reference/robotics-learning-map — sửa: bảng repo chuyển sang danh mục tool để mỗi repo chỉ ghi một chỗ.
+- 2026-12-11 — Knowledge Flush cuối phiên — đã rà checklist 4b: không còn tri thức mới ngoài các mục trên.

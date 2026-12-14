@@ -15,3 +15,9 @@ title: Knowledge change log
 - 2026-12-11 — reference/robotics-ai-prompts — thêm: 8 mẫu prompt và lệnh LeRobot SO-101, ROS 2 Lyrical, lấy từ khối code của bài 6 tháng (lần đọc trước bỏ sót).
 - 2026-12-11 — reference/robotics-learning-map — sửa: bảng repo chuyển sang danh mục tool để mỗi repo chỉ ghi một chỗ.
 - 2026-12-11 — Knowledge Flush cuối phiên — đã rà checklist 4b: không còn tri thức mới ngoài các mục trên.
+- 2026-12-14 — systems/design-os-3d-blender — thêm: phân tích toàn repo jangtrinh/design-os-3d-blender @ 94ecf8e (MCP server, cổng kiểm in, tri thức CAD robot, bản build mẫu, giấy phép PolyForm Shield).
+- 2026-12-14 — runbooks/blender-print-gate — thêm: lệnh chạy cổng kiểm in, đã chạy trên Blender 5.3 (1 chi tiết đạt, 4 chi tiết sai bị bắt đúng).
+- 2026-12-14 — gotchas/blender-mesh-inertia-units, gotchas/source-available-license-polyform — thêm.
+- 2026-12-14 — reference/robotics-open-source-tools — sửa: thêm mục 11 «Thiết kế 3D và kiểm in» (Blender, mcp-for-blender, design-os-3d-blender), tổng 44 repo.
+- 2026-12-14 — feedback.csv F-0003 — thêm: không cài design-os-3d-blender thường trực, dùng khi cần.
+- 2026-12-14 — Knowledge Flush cuối phiên — đã rà checklist 4b: không còn tri thức mới ngoài các mục trên.

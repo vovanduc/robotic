@@ -9,9 +9,10 @@ Tri thức lâu bền về robotics (định dạng OKF: markdown có frontmatte
 
 ## Bắt đầu từ đây
 - [Lộ trình học robotics 6 tháng](reference/robotics-learning-map.md): học gì trước, khóa học, repo, chi phí phần cứng.
-- [Danh mục tool và framework mã nguồn mở](reference/robotics-open-source-tools.md): 41 repo theo tầng, tra khi chọn thư viện cho dự án.
+- [Danh mục tool và framework mã nguồn mở](reference/robotics-open-source-tools.md): 44 repo theo tầng (có mục thiết kế 3D và kiểm in), tra khi chọn thư viện cho dự án.
 - [Mẫu prompt và lệnh cài đặt](reference/robotics-ai-prompts.md): nhờ AI dò lỗi mạch, nguồn, ROS; dựng SO-101.
 - [Microduck](systems/microduck.md): robot đầu tiên đang tìm hiểu.
+- [design-os-3d-blender](systems/design-os-3d-blender.md): agent dựng chi tiết in 3D trong Blender và kiểm theo spec mm; [runbook chạy cổng kiểm in](runbooks/blender-print-gate.md).
 
 ## Danh mục
 - [systems/](systems/index.md): robot, board, phần mềm robotics

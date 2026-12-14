@@ -30,6 +30,17 @@
       "status": "not-started",
       "done_when": "Lệnh uv run mjpython scripts/infer_policy.py --walking <policy.onnx> mở viewer MuJoCo trên Mac và con vịt đi theo phím; lệnh và commit SHA ghi vào knowledge/runbooks/.",
       "evidence": ""
+    },
+    {
+      "id": "feat-004",
+      "name": "Phân tích và nạp design-os-3d-blender",
+      "description": "Đọc toàn repo jangtrinh/design-os-3d-blender (MCP server, cổng kiểm in, tri thức CAD robot, bản build mẫu, giấy phép), chạy thử trên máy, quyết định cách đưa vào dự án.",
+      "dependencies": [
+        "feat-001"
+      ],
+      "status": "done",
+      "done_when": "knowledge/ có bài hệ thống, runbook đã chạy thật trên Blender của máy, gotcha giấy phép và đơn vị quán tính, danh mục tool có mục thiết kế 3D; kb.py validate --links xanh.",
+      "evidence": "production-gate.py trên Blender 5.3.0 ngày 2026-12-14: positive thoát 0; thinwall, missinghole, wrongdim, nonmanifold thoát 1 với đúng mục hỏng. self_check.py thoát 0. ./init.sh xanh."
     }
   ]
 }

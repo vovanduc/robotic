@@ -1,7 +1,7 @@
 ---
 type: reference
-title: Danh mục tool và framework robotics mã nguồn mở (41 repo, đã kiểm bằng gh api)
-description: Repo mã nguồn mở xếp theo tầng của một robot (vi điều khiển, thiết kế PCB, robot mở, ROS 2, mô phỏng, thuật toán, thị giác, robot learning, skill cho agent), kèm giấy phép, số sao, lần push cuối, và lưu ý chạy được trên Mac hay cần GPU NVIDIA.
+title: Danh mục tool và framework robotics (44 repo, đã kiểm bằng gh api)
+description: Repo xếp theo tầng của một robot (vi điều khiển, thiết kế PCB, robot mở, ROS 2, mô phỏng, thuật toán, thị giác, robot learning, skill cho agent, thiết kế 3D cho in), kèm giấy phép, số sao, lần push cuối, và lưu ý chạy được trên Mac hay cần GPU NVIDIA. Phần lớn là mã nguồn mở; repo nào chỉ là source-available thì ghi rõ.
 tags: [open-source, tools, framework, ros2, mujoco, lerobot, kicad, arduino, esp32, simulation, robot-learning]
 timestamp: 2026-12-11T14:40:00+07:00
 when:
@@ -113,19 +113,30 @@ Repo này chứa 19 skill, trong đó có `so101-bringup`, `mujoco-playground-rl
 | `jslee02/awesome-robotics-libraries` | Tra thêm thư viện và phần mềm robotics | CC0-1.0 | 3.138 | 2026-12-10 |
 | `kiloreux/awesome-robotics` | Danh sách tài nguyên robotics. Ít cập nhật | NOASSERTION | 7.356 | 2024-09-22 |
 
+# 11. Thiết kế 3D và kiểm in
+
+Số liệu đọc bằng `gh api` ngày 14/12/2026 [S8].
+
+| Repo | Dùng khi | Giấy phép | Sao | Push cuối |
+|---|---|---|---|---|
+| `blender/blender` | Bản sao chính thức của Blender: dựng mô hình 3D, script bằng Python (bpy) | NOASSERTION | 23.512 | 2026-12-12 |
+| `ahujasid/mcp-for-blender` | Addon cho agent AI điều khiển Blender đang mở qua MCP (tên cũ `blender-mcp`) | GPL-3.0 | 38.810 | 2026-12-13 |
+| `jangtrinh/design-os-3d-blender` | Agent dựng chi tiết cơ khí trong Blender và kiểm điều kiện in theo spec mm. **Source-available (PolyForm Shield), không phải mã nguồn mở**: không chép vào repo, xem [bài riêng](../systems/design-os-3d-blender.md) | PolyForm-Shield-1.0.0 (GitHub ghi NOASSERTION) | 145 | 2026-12-11 |
+
 # Phần bỏ qua khi nạp
 
 Post [S5] mở đầu bằng câu «kỹ sư Google DeepMind vừa chia sẻ 20 repo họ dùng trong lab». Post không dẫn nguồn cho câu này, và 7 trong 20 repo không thuộc DeepMind. Các câu «hệ thống tiết kiệm 100K USD/tháng» và «học đủ stack với 0 USD» cũng không có căn cứ, nên tôi không nạp.
 
 # Nguồn
 
-- [S1] `gh api repos/<owner>/<repo>` chạy ngày 11/12/2026 cho cả 41 repo: lấy sao, giấy phép, push cuối, mô tả.
+- [S1] `gh api repos/<owner>/<repo>` chạy ngày 11/12/2026 cho 41 repo của mục 1–10: lấy sao, giấy phép, push cuối, mô tả.
 - [S2] README đọc ngày 11/12/2026 của `robotics-antigravity-plugin` @ `771c75e`, `gemini-robotics-sdk` và `open_x_embodiment`.
 - [S3] Post @noisyb0y1: https://x.com/noisyb0y1/status/2129357749133668471
 - [S4] X Article «How to become a Robotics Engineer in 6 months», @0xMovez: https://x.com/0xMovez/status/2129225587289890865
 - [S5] Post @0xMovez, 20 repo: https://x.com/0xMovez/status/2130802864549187874
 - [S6] README `pollen-robotics/microduck_rl` @ `5cb94ac` và mô tả repo `mujocolab/mjlab`.
 - [S7] `gh api repos/google-deepmind/robotics-antigravity-plugin/git/trees/HEAD?recursive=1`: thư mục `plugins/robotics/skills/`.
+- [S8] `gh api repos/<owner>/<repo>` chạy ngày 14/12/2026 cho 3 repo của mục 11; giấy phép design-os-3d-blender đọc từ file `LICENSE` @ `94ecf8e`.
 
 # Liên quan
 

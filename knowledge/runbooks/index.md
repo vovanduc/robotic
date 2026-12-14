@@ -4,4 +4,4 @@ title: Runbooks — vận hành
 ---
 # Runbooks — vận hành
 
-<!-- liệt kê + link các concept trong thư mục này -->
+- [Chạy cổng kiểm in 3D](blender-print-gate.md): lệnh production-gate.py của design-os-3d-blender, đã chạy trên Blender 5.3.

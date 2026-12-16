@@ -53,7 +53,7 @@ Các bài huấn luyện có sẵn: đi theo lệnh vận tốc (bài chính), �
 
 # Nên bắt đầu học từ đâu
 
-Đề xuất (chưa kiểm trên máy này): bắt đầu bằng phần mềm và mô phỏng, chưa cần phần cứng. Chạy policy có sẵn trong MuJoCo trên Mac bằng `scripts/infer_policy.py` của `microduck_rl`, rồi đọc `docs/design/architecture.md` của `microduck`. Huấn luyện policy mới cần GPU CUDA, xem [gotcha về GPU](../gotchas/microduck-rl-needs-cuda.md).
+Bước đầu không cần phần cứng: chạy policy có sẵn trong MuJoCo trên Mac và lái bằng bàn phím. Đã chạy được ngày 14/12/2026, xem [runbook](../runbooks/microduck-sim-on-mac.md). Lệnh tiến nhỏ hơn khoảng 0,3 m/s thì vịt đứng yên, xem [gotcha vùng chết](../gotchas/microduck-velstand-command-dead-zone.md). Bước kế (đề xuất): đọc `docs/design/architecture.md` của `microduck`. Huấn luyện policy mới cần GPU CUDA, xem [gotcha về GPU](../gotchas/microduck-rl-needs-cuda.md).
 
 # Nguồn
 
@@ -64,4 +64,4 @@ Các bài huấn luyện có sẵn: đi theo lệnh vận tốc (bài chính), �
 
 # Liên quan
 
-[Gotcha: huấn luyện cần GPU CUDA](../gotchas/microduck-rl-needs-cuda.md) · [Gotcha: điện áp pin cao hơn định mức servo](../gotchas/microduck-battery-above-servo-rating.md)
+[Runbook chạy trên Mac](../runbooks/microduck-sim-on-mac.md) · [Gotcha: vùng chết của lệnh](../gotchas/microduck-velstand-command-dead-zone.md) · [Gotcha: huấn luyện cần GPU CUDA](../gotchas/microduck-rl-needs-cuda.md) · [Gotcha: điện áp pin cao hơn định mức servo](../gotchas/microduck-battery-above-servo-rating.md)

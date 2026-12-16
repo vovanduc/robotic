@@ -27,9 +27,9 @@
       "dependencies": [
         "feat-002"
       ],
-      "status": "not-started",
+      "status": "done",
       "done_when": "Lệnh uv run mjpython scripts/infer_policy.py --walking <policy.onnx> mở viewer MuJoCo trên Mac và con vịt đi theo phím; lệnh và commit SHA ghi vào knowledge/runbooks/.",
-      "evidence": ""
+      "evidence": "2026-12-14: uv run mjpython scripts/infer_policy.py --walking velstand.onnx --new-cmd-obs (microduck_rl @ 5cb94ac, policies Hub @ 236d183) mở viewer MuJoCo; gõ phím qua pseudo-terminal: lệnh 0 -> 0,00 m/s; UP -> lệnh 0,30, đạt 0,15 m/s; SPACE -> 0,00; q thoát mã 0. Runbook: knowledge/runbooks/microduck-sim-on-mac.md."
     },
     {
       "id": "feat-004",
@@ -41,6 +41,28 @@
       "status": "done",
       "done_when": "knowledge/ có bài hệ thống, runbook đã chạy thật trên Blender của máy, gotcha giấy phép và đơn vị quán tính, danh mục tool có mục thiết kế 3D; kb.py validate --links xanh.",
       "evidence": "production-gate.py trên Blender 5.3.0 ngày 2026-12-14: positive thoát 0; thinwall, missinghole, wrongdim, nonmanifold thoát 1 với đúng mục hỏng. self_check.py thoát 0. ./init.sh xanh."
+    },
+    {
+      "id": "feat-005",
+      "name": "Nạp môn ROB 311 (Michigan) và ballbot",
+      "description": "Chưng cất toàn bộ repo vovanduc/rob311 (fork của michiganrobotics/rob311): bài giảng, lab, bài tập, code, BOM vào knowledge/.",
+      "dependencies": [
+        "feat-001"
+      ],
+      "status": "done",
+      "done_when": "knowledge/ có bài hệ thống ballbot, bài tham chiếu cả môn, bài phương pháp chọn motor, bài công thức đổi mô-men đã kiểm bằng số, gotcha thông số lệch và phụ thuộc thiếu; kb.py validate --links xanh.",
+      "evidence": "2026-12-16: 3 trinh sát đọc 25 bài giảng, Labs/, HWs/, Lecture Files/, Resources/ @ 6861e24; tự đọc ROB311_steering_demo.py; công thức đổi mô-men round-trip sai số 2,7e-15 (Python); ./init.sh xanh."
+    },
+    {
+      "id": "feat-006",
+      "name": "Nạp danh sách Awesome Weekly Robotics",
+      "description": "Chưng cất msadowski/awesome-weekly-robotics vào knowledge/reference với số liệu GitHub đã kiểm và lựa chọn cho dự án.",
+      "dependencies": [
+        "feat-001"
+      ],
+      "status": "done",
+      "done_when": "knowledge/reference/awesome-weekly-robotics.md có đủ 168 mục theo 20 nhóm chính, số liệu GitHub cho mọi repo, đánh dấu repo cũ, đổi tên, link chết, và mục lựa chọn cho dự án; kb.py validate --links xanh.",
+      "evidence": "2026-12-16: GraphQL 100 repo (99 trả dữ liệu, 1 không còn), HTTP 68 link ngoài; ./init.sh xanh."
     }
   ]
 }

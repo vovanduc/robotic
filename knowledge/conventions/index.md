@@ -1,7 +1,7 @@
 ---
 type: index
-title: Conventions — quy ước code/kiến trúc
+title: Conventions — quy tắc thiết kế và làm việc
 ---
-# Conventions — quy ước code/kiến trúc
+# Conventions — quy tắc thiết kế và làm việc
 
-<!-- liệt kê + link các concept trong thư mục này -->
+- [Quy tắc thiết kế chi tiết in FDM](fdm-print-design-rules.md): hướng in, bù lỗ 0,1–0,3 mm, bắt vít, infill, dung sai ISO 2768-mK.

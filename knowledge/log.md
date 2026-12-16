@@ -21,3 +21,14 @@ title: Knowledge change log
 - 2026-12-14 — reference/robotics-open-source-tools — sửa: thêm mục 11 «Thiết kế 3D và kiểm in» (Blender, mcp-for-blender, design-os-3d-blender), tổng 44 repo.
 - 2026-12-14 — feedback.csv F-0003 — thêm: không cài design-os-3d-blender thường trực, dùng khi cần.
 - 2026-12-14 — Knowledge Flush cuối phiên — đã rà checklist 4b: không còn tri thức mới ngoài các mục trên.
+- 2026-12-14 — runbooks/microduck-sim-on-mac — thêm: chạy velstand trong MuJoCo trên Mac, lái bằng phím (đã gõ phím thật qua pseudo-terminal), số đo vận tốc.
+- 2026-12-14 — gotchas/microduck-velstand-command-dead-zone — thêm: lệnh nhỏ bị bỏ qua, có số bench trong môi trường huấn luyện.
+- 2026-12-14 — gotchas/microduck-rl-needs-cuda, systems/microduck — sửa: render và bench chạy được trên CPU với --device cpu; bước đầu đã kiểm.
+- 2026-12-16 — systems/rob311-ballbot, reference/rob311-course — thêm: chưng cất toàn repo vovanduc/rob311 (fork của michiganrobotics/rob311) @ 6861e24: 25 bài giảng, 14 lab, 5 bài tập, code, BOM.
+- 2026-12-16 — domain/motor-gearbox-sizing, domain/ballbot-omniwheel-torque-map — thêm: hai bài phương pháp dùng lại được ngoài ballbot; công thức đổi mô-men đã kiểm bằng số.
+- 2026-12-16 — gotchas/rob311-parameter-mismatch, gotchas/rob311-missing-dependencies — thêm.
+- 2026-12-16 — reference/robotics-open-source-tools, reference/robotics-learning-map — sửa: thêm rob311 (45 repo); thêm ROB 311 vào danh sách khóa học.
+- 2026-12-16 — conventions/fdm-print-design-rules — thêm: tách quy tắc in FDM và dung sai từ reference/rob311-course thành bài quy ước.
+- 2026-12-16 — reference/awesome-weekly-robotics — thêm: chưng cất msadowski/awesome-weekly-robotics @ b2d09f0 (168 mục, 100 repo kiểm bằng GraphQL, 68 link ngoài kiểm HTTP), đánh dấu 32 repo cũ, 9 đổi tên, 4 link chết; mục lựa chọn cho dự án.
+- 2026-12-16 — reference/robotics-open-source-tools, AGENTS.md — sửa: thêm dòng trỏ awesome-weekly-robotics (46 repo); luật ngoại lệ cho danh sách tổng hợp lớn.
+- 2026-12-16 — Knowledge Flush cuối phiên — đã rà checklist 4b: không còn tri thức mới ngoài các mục trên. Chủ dự án sẽ tối ưu và lọc lại tri thức sau.

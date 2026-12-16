@@ -31,6 +31,7 @@ Feature chỉ `done` khi `done_when` đạt, đã chạy kiểm thật trong phi
 - Repo GitHub: ghim nguồn theo commit SHA, vì repo robotics đổi nhanh.
 - Mỗi robot hoặc hệ thống là một concept trong `knowledge/systems/`; cạm bẫy vào `knowledge/gotchas/` (bắt buộc có `when:`). Ghi thêm một dòng vào `knowledge/log.md`.
 - Tool hoặc framework mã nguồn mở gặp trong tài liệu: thêm vào `knowledge/reference/robotics-open-source-tools.md` đúng tầng, kèm giấy phép, sao, push cuối đọc bằng `gh api`, và lưu ý chạy trên Mac hay cần NVIDIA. Mỗi repo chỉ ghi ở danh mục này; bài khác link tới.
+- Ngoại lệ: một danh sách tổng hợp lớn bên ngoài (awesome list) được chưng cất thành một bài riêng trong `knowledge/reference/`, kèm số liệu GitHub và mục «Lựa chọn cho dự án». Danh mục chính chỉ thêm một dòng trỏ tới bài đó; repo trong danh sách chỉ vào danh mục chính khi được chọn dùng.
 - Đọc hết bài được trích dẫn và các khối code trong X Article (`tweet.article.content.entityMap`, loại `MARKDOWN`), không chỉ phần chữ.
 
 ## End of Session (cuối phiên)

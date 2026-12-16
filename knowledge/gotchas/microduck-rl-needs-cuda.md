@@ -15,11 +15,10 @@ README của `microduck_rl` ghi: huấn luyện cần GPU CUDA vì chạy qua Mu
 
 # Làm thay
 
-- Xem và lái policy đã xuất trên Mac: `uv run mjpython scripts/infer_policy.py --walking output.onnx`. Trên macOS, viewer MuJoCo phải chạy dưới `mjpython`, có sẵn trong venv [S1].
-- Huấn luyện mà không có GPU: thêm `--hf-jobs` vào lệnh train để chạy trên Hugging Face Jobs [S1].
-- Máy ARM có CUDA (DGX Spark, Jetson): đặt `UV_HTTP_TIMEOUT=600` cho lần `uv sync` đầu, vì phải tải khoảng 2 GB wheel CUDA [S1].
-
-Chưa kiểm trên máy này: các lệnh trên lấy từ README, chưa chạy thử.
+- Xem và lái policy đã xuất trên Mac: `uv run mjpython scripts/infer_policy.py --walking <policy.onnx> --new-cmd-obs`. Trên macOS, viewer MuJoCo phải chạy dưới `mjpython`, có sẵn trong venv [S1]. Đã chạy được ngày 14/12/2026, xem [runbook](../runbooks/microduck-sim-on-mac.md).
+- `scripts/render_policy.py` và `scripts/velstand_bench.py` dùng môi trường huấn luyện nhưng chạy được trên CPU của Mac với cờ `--device cpu`; mặc định là `cuda:0` và sẽ lỗi `Torch not compiled with CUDA enabled`. Đã chạy ngày 14/12/2026: video 21 giây mất khoảng 82 giây, bench `probe` mất khoảng 3,5 phút.
+- Huấn luyện mà không có GPU: thêm `--hf-jobs` vào lệnh train để chạy trên Hugging Face Jobs [S1]. Chưa chạy thử.
+- Máy ARM có CUDA (DGX Spark, Jetson): đặt `UV_HTTP_TIMEOUT=600` cho lần `uv sync` đầu, vì phải tải khoảng 2 GB wheel CUDA [S1]. Chưa chạy thử.
 
 # Nguồn
 
@@ -27,4 +26,4 @@ Chưa kiểm trên máy này: các lệnh trên lấy từ README, chưa chạy 
 
 # Liên quan
 
-[Microduck](../systems/microduck.md)
+[Microduck](../systems/microduck.md) · [Runbook chạy Microduck trên Mac](../runbooks/microduck-sim-on-mac.md)

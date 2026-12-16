@@ -1,6 +1,6 @@
 ---
 type: reference
-title: Danh mục tool và framework robotics (44 repo, đã kiểm bằng gh api)
+title: Danh mục tool và framework robotics (46 repo, đã kiểm bằng gh api)
 description: Repo xếp theo tầng của một robot (vi điều khiển, thiết kế PCB, robot mở, ROS 2, mô phỏng, thuật toán, thị giác, robot learning, skill cho agent, thiết kế 3D cho in), kèm giấy phép, số sao, lần push cuối, và lưu ý chạy được trên Mac hay cần GPU NVIDIA. Phần lớn là mã nguồn mở; repo nào chỉ là source-available thì ghi rõ.
 tags: [open-source, tools, framework, ros2, mujoco, lerobot, kicad, arduino, esp32, simulation, robot-learning]
 timestamp: 2026-12-11T14:40:00+07:00
@@ -43,6 +43,7 @@ Giấy phép `NOASSERTION` nghĩa là GitHub không tự nhận diện được 
 | `HybridRobotics/berkeley-humanoid-lite` | Humanoid mở, cao 0,8 m, khoảng 4.312 USD linh kiện [S4] | MIT | 2.368 | 2026-03-10 |
 | `linorobot/linorobot2` | Robot di động tự hành chạy ROS 2 (2WD, 4WD, Mecanum) | Apache-2.0 | 1.108 | 2026-12-08 |
 | `pollen-robotics/microduck` | Phần mềm chạy trên robot vịt hai chân Microduck, xem [Microduck](../systems/microduck.md) | Apache-2.0 | 14.423 | 2026-12-10 |
+| `michiganrobotics/rob311` | Tài liệu môn ROB 311: ballbot giữ thăng bằng trên bóng rổ (slide, lab, CAD, code). Fork: `vovanduc/rob311`. Xem [ballbot](../systems/rob311-ballbot.md) [S9] | GPL-3.0 | 1.345 | 2024-05-22 |
 
 # 4. ROS 2 — khung nối cảm biến, motor và logic
 
@@ -112,6 +113,7 @@ Repo này chứa 19 skill, trong đó có `so101-bringup`, `mujoco-playground-rl
 |---|---|---|---|---|
 | `jslee02/awesome-robotics-libraries` | Tra thêm thư viện và phần mềm robotics | CC0-1.0 | 3.138 | 2026-12-10 |
 | `kiloreux/awesome-robotics` | Danh sách tài nguyên robotics. Ít cập nhật | NOASSERTION | 7.356 | 2024-09-22 |
+| `msadowski/awesome-weekly-robotics` | 168 dự án của bản tin Weekly Robotics, đã chưng cất kèm số liệu GitHub và lựa chọn cho dự án: [bài riêng](awesome-weekly-robotics.md) [S10] | không có file giấy phép | 1.147 | 2026-05-31 |
 
 # 11. Thiết kế 3D và kiểm in
 
@@ -137,6 +139,8 @@ Post [S5] mở đầu bằng câu «kỹ sư Google DeepMind vừa chia sẻ 20 
 - [S6] README `pollen-robotics/microduck_rl` @ `5cb94ac` và mô tả repo `mujocolab/mjlab`.
 - [S7] `gh api repos/google-deepmind/robotics-antigravity-plugin/git/trees/HEAD?recursive=1`: thư mục `plugins/robotics/skills/`.
 - [S8] `gh api repos/<owner>/<repo>` chạy ngày 14/12/2026 cho 3 repo của mục 11; giấy phép design-os-3d-blender đọc từ file `LICENSE` @ `94ecf8e`.
+- [S9] `gh api repos/michiganrobotics/rob311` và `repos/vovanduc/rob311` chạy ngày 16/12/2026.
+- [S10] `gh api repos/msadowski/awesome-weekly-robotics` chạy ngày 16/12/2026.
 
 # Liên quan
 

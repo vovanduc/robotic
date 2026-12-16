@@ -56,6 +56,7 @@ Có thể học với 0 USD bằng mô phỏng hoàn toàn; khi đó chỉ mất
 - Tháng 4: ETH Programming for Robotics: ROS.
 - Tháng 5: MIT 18.06 Linear Algebra; Modern Robotics (Northwestern, sách và khóa Coursera); Stanford CS223A; ETH Robot Dynamics; CMU 16-735 Motion Planning; MIT Robotic Manipulation và Underactuated Robotics (Russ Tedrake); Stanford CS231n.
 - Tháng 6: Berkeley CS 287 Advanced Robotics.
+- Xuyên tháng 2–5, có robot thật để build: Michigan ROB 311 «How to Build Robots and Make Them Move» (ballbot, có video YouTube). Nguồn và tóm tắt: [tham chiếu ROB 311](rob311-course.md) (do chủ dự án thêm 16/12/2026, không có trong bài gốc).
 - Sách dùng xuyên suốt: «Introduction to Autonomous Robots» (CU Boulder, MIT Press, miễn phí trên GitHub); «Kalman and Bayesian Filters in Python» (Roger Labbe, miễn phí).
 
 Link đầy đủ nằm trong bài gốc [S1].

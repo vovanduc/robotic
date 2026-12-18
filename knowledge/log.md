@@ -32,3 +32,6 @@ title: Knowledge change log
 - 2026-12-16 — reference/awesome-weekly-robotics — thêm: chưng cất msadowski/awesome-weekly-robotics @ b2d09f0 (168 mục, 100 repo kiểm bằng GraphQL, 68 link ngoài kiểm HTTP), đánh dấu 32 repo cũ, 9 đổi tên, 4 link chết; mục lựa chọn cho dự án.
 - 2026-12-16 — reference/robotics-open-source-tools, AGENTS.md — sửa: thêm dòng trỏ awesome-weekly-robotics (46 repo); luật ngoại lệ cho danh sách tổng hợp lớn.
 - 2026-12-16 — Knowledge Flush cuối phiên — đã rà checklist 4b: không còn tri thức mới ngoài các mục trên. Chủ dự án sẽ tối ưu và lọc lại tri thức sau.
+- 2026-12-18 — systems/tidesense, gotchas/tidesense-license-noncommercial — thêm: đánh giá HumpbackLab/tidesense @ bd2c0aa (bo VIO camera + IMU) và video giới thiệu TideSense Nano; ứng dụng cho robot di động, drone, robot chân, ballbot.
+- 2026-12-18 — reference/robotics-open-source-tools — sửa: thêm tidesense vào mục thị giác (47 repo).
+- 2026-12-18 — Knowledge Flush cuối phiên — đã rà checklist 4b: không còn tri thức mới ngoài các mục trên.

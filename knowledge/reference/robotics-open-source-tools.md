@@ -1,6 +1,6 @@
 ---
 type: reference
-title: Danh mục tool và framework robotics (46 repo, đã kiểm bằng gh api)
+title: Danh mục tool và framework robotics (47 repo, đã kiểm bằng gh api)
 description: Repo xếp theo tầng của một robot (vi điều khiển, thiết kế PCB, robot mở, ROS 2, mô phỏng, thuật toán, thị giác, robot learning, skill cho agent, thiết kế 3D cho in), kèm giấy phép, số sao, lần push cuối, và lưu ý chạy được trên Mac hay cần GPU NVIDIA. Phần lớn là mã nguồn mở; repo nào chỉ là source-available thì ghi rõ.
 tags: [open-source, tools, framework, ros2, mujoco, lerobot, kicad, arduino, esp32, simulation, robot-learning]
 timestamp: 2026-12-11T14:40:00+07:00
@@ -80,6 +80,7 @@ Giấy phép `NOASSERTION` nghĩa là GitHub không tự nhận diện được 
 | Repo | Dùng khi | Giấy phép | Sao | Push cuối |
 |---|---|---|---|---|
 | `opencv/opencv` | Hiệu chỉnh camera, tìm đường viền, nhận vật thể | Apache-2.0 | 91.979 | 2026-12-11 |
+| `HumpbackLab/tidesense` | Bo camera global shutter + IMU tự tính vị trí (VIO) và xuất pose qua ROS 2; bản Nano 69 USD. Phần cứng CC BY-NC-SA (cấm thương mại). Build SDK cần container Linux. Xem [TideSense](../systems/tidesense.md) [S11] | (không ghi) | 280 | 2026-12-18 |
 | `google-deepmind/tapnet` | Bám một điểm bất kỳ qua video (Tracking Any Point) | Apache-2.0 | 2.289 | 2026-11-02 |
 
 # 8. Robot learning (học từ demo, RL, mô hình nền)
@@ -141,6 +142,7 @@ Post [S5] mở đầu bằng câu «kỹ sư Google DeepMind vừa chia sẻ 20 
 - [S8] `gh api repos/<owner>/<repo>` chạy ngày 14/12/2026 cho 3 repo của mục 11; giấy phép design-os-3d-blender đọc từ file `LICENSE` @ `94ecf8e`.
 - [S9] `gh api repos/michiganrobotics/rob311` và `repos/vovanduc/rob311` chạy ngày 16/12/2026.
 - [S10] `gh api repos/msadowski/awesome-weekly-robotics` chạy ngày 16/12/2026.
+- [S11] `gh api repos/HumpbackLab/tidesense` chạy ngày 18/12/2026; giấy phép phần cứng đọc từ `README.en.md` @ `bd2c0aa`.
 
 # Liên quan
 

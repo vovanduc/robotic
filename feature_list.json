@@ -63,6 +63,17 @@
       "status": "done",
       "done_when": "knowledge/reference/awesome-weekly-robotics.md có đủ 168 mục theo 20 nhóm chính, số liệu GitHub cho mọi repo, đánh dấu repo cũ, đổi tên, link chết, và mục lựa chọn cho dự án; kb.py validate --links xanh.",
       "evidence": "2026-12-16: GraphQL 100 repo (99 trả dữ liệu, 1 không còn), HTTP 68 link ngoài; ./init.sh xanh."
+    },
+    {
+      "id": "feat-007",
+      "name": "Đánh giá TideSense (bo VIO camera + IMU) cho robotics",
+      "description": "Đọc HumpbackLab/tidesense và video giới thiệu TideSense Nano, đánh giá ứng dụng vào robotics và giấy phép.",
+      "dependencies": [
+        "feat-001"
+      ],
+      "status": "done",
+      "done_when": "knowledge/ có bài hệ thống TideSense (thông số, kỹ thuật, ứng dụng, mức tin cậy số liệu, mỗi ý có nguồn), gotcha giấy phép, dòng trong danh mục tool; kb.py validate --links xanh.",
+      "evidence": "2026-12-18: README, schurvins, depth, vio-depth, vio-compare, nano @ bd2c0aa; gh api repo và cây file; trang bán Nano; mô tả video zUBrcaip80c. ./init.sh xanh."
     }
   ]
 }

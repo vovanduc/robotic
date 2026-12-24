@@ -22,7 +22,7 @@ Feature chỉ `done` khi `done_when` đạt, đã chạy kiểm thật trong phi
 
 ## Cách viết
 
-- Viết cho người đọc ít ngữ cảnh: ý chính ở đầu, câu ngắn, không dùng nhãn tự đặt mà không giải nghĩa. Áp cho progress, evidence, commit, spec, plan, knowledge.
+- Viết cho người đọc ít ngữ cảnh: ý chính ở đầu, câu trọn vẹn đủ chủ ngữ và động từ, không dùng nhãn tự đặt mà không giải nghĩa. Áp cho progress, evidence, commit, spec, plan, knowledge.
 - Grounding: mọi nhận định về robot, linh kiện, thông số, giá phải có nguồn (URL, `repo@sha`, trang). Không có nguồn thì ghi «chưa có nguồn», không lấp bằng trí nhớ model.
 
 ## Nạp tài liệu robotics vào tri thức
